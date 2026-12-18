@@ -1,0 +1,22 @@
+[
+    {
+        "id": 1,
+        "name": "Samsung Mobile",
+        "price": 25000
+    },
+    {
+        "id": 2,
+        "name": "HP Pavilion Laptop",
+        "price": 65000
+    },
+    {
+        "id": 4,
+        "name": "Lenovo Keyboard",
+        "price": 2000
+    },
+    {
+        "id": 5,
+        "name": "Logitech Mouse",
+        "price": 1500
+    }
+]

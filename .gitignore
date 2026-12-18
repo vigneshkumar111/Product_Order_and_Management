@@ -1,0 +1,32 @@
+# Environment files and secrets
+**/.env*
+!**/.env.example
+
+# PHP dependencies
+**/vendor/
+
+# Node.js dependencies
+**/node_modules/
+
+# Next.js generated files
+**/.next/
+
+# Laravel generated files
+backend/storage/logs/
+backend/storage/framework/cache/
+backend/storage/framework/sessions/
+backend/storage/framework/views/
+
+# Log files
+*.log
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Laravel PHPUnit cache
+backend/.phpunit.result.cache
+
+# SQLite database files
+backend/database/*.sqlite
+backend/product_management
